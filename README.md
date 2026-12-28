@@ -1,7 +1,7 @@
 
 <!--
   Akash Patel | GitHub Profile README
-  GitHub: https://github.com/Akkiii
+  GitHub: https://github.com/AkashP4995
 -->
 
 <h1 align="center">Hi, I'm Akash Patel 👋</h1>
@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akkiii">
-    <img src="https://img.shields.io/badge/GitHub-Akkiii-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <a href="https://github.com/AkashP4995">
+    <img src="https://img.shields.io/badge/GitHub-AkashP4995-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="https://github.com/Akkiii?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-Explore-0969DA?style=for-the-badge&logo=github" alt="Repositories"/>
@@ -98,8 +98,8 @@ Android application development.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akkiii&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akkiii&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AkashP4995&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkashP4995&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used languages"/>
 </p>
 
 ## 🤝 Let's Connect
@@ -107,10 +107,10 @@ Android application development.
 I'm always interested in discussing Android engineering, software architecture and interesting technology projects.
 
 <p align="center">
-  <a href="https://github.com/Akkiii">
+  <a href="https://github.com/AkashP4995">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/akash-patel-53870588/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
